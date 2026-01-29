@@ -1,0 +1,159 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+.logo {
+  font-size: 2rem;      
+  font-weight: 500;      
+  letter-spacing: 2px;   
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #020617;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 15px;   
+  box-sizing: border-box;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 12px;           
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #a855f7;
+  font-size: 18px;    
+  font-weight: 500;
+  gap: 10px;
+  padding: 10px;
+  white-space: nowrap; 
+}
+
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 40px;
+  background: #1e293b;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+}
+
+.hero button {
+  padding: 10px 25px;
+  background: #2563eb;
+  border: none;
+  color: white;
+  border-radius: 5px;
+}
+
+.hero-image img {
+  width: 300px;
+}
+
+.about {
+  display: flex;
+  align-items: center;
+  padding: 60px 40px;
+  background: white;
+  color: black;
+}
+
+.about-image img {
+  width: 250px;
+}
+
+.about-text {
+  margin-left: 40px;
+}
+
+.about button {
+  padding: 10px 25px;
+  background: #2563eb;
+  border: none;
+  color: white;
+}
+
+.skills {
+  padding: 70px 40px;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.skill-box {
+  background: #1e293b;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+.projects {
+  padding: 100px 40px;
+  background: #0f172a;   /* dark but clean */
+  color:black;
+  text-align: center;
+}
+
+.project-card {
+  background: linear-gradient(135deg, #020617, #1e293b);
+  padding: 25px 30px;
+  margin: 25px auto;
+  max-width: 800px;
+  border-radius: 12px;
+  border: 1px solid #334155;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.project-card h3 {
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+  color: #ffffff;
+}
+
+.project-card p {
+  color: #cbd5f5;
+  line-height: 1.6;
+}
+
+.contact {
+  padding: 100px 40px;
+  background: #020617;
+  color: white;
+  text-align: left;
+}
+
+.contact h2 {
+  margin-bottom: 20px;
+}
+
+.contact p {
+  margin: 10px 0;
+  font-size: 1.1rem;
+}
+
